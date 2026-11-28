@@ -1,0 +1,29 @@
+{
+  "review_date": "2026-11-27",
+  "scope": "default branch files and imported notebook snapshots",
+  "method": "JSON format and Python AST parsing; standard one-line notebook magics excluded from AST",
+  "full_dataset_execution": false,
+  "files": [
+    {
+      "repo": "lstm-classifier",
+      "path": "notebooks/r_v2.ipynb",
+      "checked": 16,
+      "skipped": [],
+      "errors": []
+    },
+    {
+      "repo": "lstm-classifier",
+      "path": "notebooks/r_v3.ipynb",
+      "checked": 13,
+      "skipped": [],
+      "errors": []
+    },
+    {
+      "repo": "lstm-classifier",
+      "path": "notebooks/r_v4.ipynb",
+      "checked": 13,
+      "skipped": [],
+      "errors": []
+    }
+  ]
+}

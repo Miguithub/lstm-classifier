@@ -1,0 +1,32 @@
+[
+  {
+    "repo": "lstm-classifier",
+    "path": "notebooks/r_v4.ipynb",
+    "source_name": "r_v4.ipynb",
+    "source_id": "1Q7jQmM5SK3NCHztNP09LoPrDrD3oFANV",
+    "modified": "2026-10-16T05:46:14.354Z",
+    "source_sha256": "1c108d2a2284144147f800c6fa4ed67da55cdbf55658d0c1ab1c14e6947c7ab3",
+    "published_sha256": "09592d8f4352ad5b42d2a406d0c1ac3230a32c982c2e445d90754eba9b665e58",
+    "outputs_removed": true
+  },
+  {
+    "repo": "lstm-classifier",
+    "path": "notebooks/r_v3.ipynb",
+    "source_name": "r_v3.ipynb",
+    "source_id": "1D3PoYj_ErH9Nx-kkj2WVauj5Sv9e-snS",
+    "modified": "2026-10-15T15:18:17.781Z",
+    "source_sha256": "fb872ac4c30b34b100068a4c21d3fe698edefbbd95d400f2a0a7ab9f7fcaafbb",
+    "published_sha256": "7380d92f769eedf78f617f1ed2098cd27f2e4e041155df6769ed6655dd4586ff",
+    "outputs_removed": true
+  },
+  {
+    "repo": "lstm-classifier",
+    "path": "notebooks/r_v2.ipynb",
+    "source_name": "r_v2.ipynb",
+    "source_id": "1aDH_4rTxPYQmfid0WlVGR_cK0EepA9Fc",
+    "modified": "2026-10-15T04:02:50.045Z",
+    "source_sha256": "440b89a28959a82a46e3c4a607b7e2dad4e9c39ce1fc7a871aa6684aa78c1807",
+    "published_sha256": "64bfb645928780e0c585bc2454fce6e651bf258fed967f68335b9954dbc25154",
+    "outputs_removed": true
+  }
+]
